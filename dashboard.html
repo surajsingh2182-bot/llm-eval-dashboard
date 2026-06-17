@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LLM Eval Dashboard — Earnings Call Analyzer</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; color: #333; }
+  h1 { text-align: center; color: #1a1a2e; }
+  h2 { color: #16213e; border-bottom: 2px solid #e94560; padding-bottom: 8px; }
+  .subtitle { text-align: center; color: #666; margin-bottom: 30px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px; }
+  .card { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+  .card h3 { margin-top: 0; color: #e94560; }
+  .card p { line-height: 1.7; font-size: 14px; }
+  .insight { background: #1a1a2e; color: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+  .insight h2 { color: #e94560; border-bottom: 2px solid #e94560; }
+  .insight p { line-height: 1.7; }
+  .finding { background: #e94560; color: white; border-radius: 8px; padding: 12px 16px; margin: 10px 0; }
+  .verdict { background: #f8f9fa; border-left: 4px solid #e94560; padding: 15px; border-radius: 5px; margin: 10px 0; }
+  .verdict h4 { margin: 0 0 8px 0; color: #1a1a2e; }
+  .tag { display: inline-block; background: #e94560; color: white; padding: 3px 10px; border-radius: 12px; font-size: 12px; margin-bottom: 10px; }
+  .score-row { display: flex; justify-content: space-between; background: #f8f9fa; padding: 10px; border-radius: 6px; margin: 5px 0; }
+</style>
+</head>
+<body>
+
+<h1>🔍 LLM Eval Dashboard</h1>
+<p class="subtitle">Earnings Call Analyzer — Apple Q2 2025 | Models: Groq (Llama 3.1) vs Mistral Small</p>
+
+<h2>📄 Model Outputs</h2>
+<div class="grid">
+  <div class="card">
+    <span class="tag">Model A</span>
+    <h3>Groq — Llama 3.1</h3>
+    <p>**Revenue and Key Financial Metrics Mentioned:**<br><br>1. Revenue: $111.2 billion, up 17% from last year.<br>2. iPhone revenue: $57 billion, up 22%.<br>3. Services revenue: $31 billion, up 16%.<br>4. Mac revenue: $8.4 billion, up 6%.<br>5. iPad revenue: $6.9 billion, up 8%.<br>6. Wearables, home, and accessories revenue: $7.9 billion, up 5%.<br>7. Gross margin: 49.3%, up 110 basis points sequentially.<br>8. Operating expenses: $18.9 billion, rising 24%.<br>9. Net income: $29.6 billion, up 22%.<br>10. Diluted EPS: $2.10, up 22%.<br>11. Cash position: $147 billion in cash and securities, $62 billion in net cash.<br>12. Shareholder return: $15 billion, including $3.8 billion in dividends and $11 billion for 42 million share repurchases.<br><br>**Top 3 Business Highlights:**<br><br>1. Record Services revenue of $31 billion, up 16%, driven by double-digit growth in both developed and emerging markets.<br>2. Strong customer acquisition, with over half of iPad buyers and Apple Watch buyers being new customers, especially in emerging markets.<br>3. AI progress, with on-device AI integration via Apple silicon and Mac as an industry leader for local AI and agentic AI development.<br><br>**Key Risks Mentioned:**<br><br>1. Significantly higher memory costs expected to impact gross margin in the June quarter.<br>2. Supply constraints affecting Mac mini and Mac Studio are anticipated to persist "several months".<br>3. Operating expenses rose 24% year over year, exceeding guidance due to a one-time SG&A expense.<br><br>**Forward Guidance or Outlook:**<br><br>1. June quarter revenue expected to grow 14%-17% year over year.<br>2. Gross margin expected at 47.5%-48.5%.<br>3. Operating expenses forecast at $18.8-$19.1 billion.<br>4. Services growth rate to be similar to the reported quarter after normalizing FX.<br>5. The company will no longer target net cash neutrality, instead evaluating cash and debt independently for flexibility.</p>
+  </div>
+  <div class="card">
+    <span class="tag">Model B</span>
+    <h3>Mistral Small</h3>
+    <p>Here’s the extracted information from the earnings call transcript:<br><br>---<br><br>### **1. Revenue and Key Financial Metrics**<br>- **Total Revenue**: $111.2B (up 17% YoY, March record)<br>- **iPhone Revenue**: $57B (up 22%, March record)<br>- **Services Revenue**: $31B (up 16%, all-time record)<br>- **Mac Revenue**: $8.4B (up 6%)<br>- **iPad Revenue**: $6.9B (up 8%)<br>- **Wearables, Home & Accessories**: $7.9B (up 5%)<br>- **Gross Margin**: 49.3% (up 110 bps sequentially, above guidance)<br>  - Product gross margin: ↓ 200 bps<br>  - Services gross margin: ↑ 20 bps<br>- **Operating Expenses**: $18.9B (up 24%, above guidance due to one-time SG&A expense)<br>- **Net Income**: $29.6B (up 22%, March record)<br>- **Diluted EPS**: $2.10 (up 22%, March record)<br>- **Cash Position**: $147B (net cash: $62B)<br>- **Shareholder Return**: $15B returned ($3.8B dividends, $11B buybacks)<br>  - New $100B buyback authorization<br>  - 4% dividend increase to $0.27/share<br>- **Installed Base**: Over 2.5B active devices (all-time high)<br><br>---<br><br>### **2. Top 3 Business Highlights**<br>1. **Strong Revenue Growth & Records**<br>   - Total revenue grew 17% YoY, exceeding guidance despite supply constraints.<br>   - iPhone revenue ($57B) and Services revenue ($31B) set March records.<br>   - Double-digit growth in all regions (e.g., Greater China +28%, India expansion).<br><br>2. **Customer Acquisition & Market Expansion**<br>   - Over half of iPad and Apple Watch buyers were new customers, especially in emerging markets.<br>   - Record new Mac customers and iPhone upgraders (iPhone 17 family most popular lineup).<br>   - Customer satisfaction ratings remained exceptionally high (96%-99%).<br><br>3. **AI & Innovation Leadership**<br>   - Emphasis on on-device AI integration via Apple Silicon.<br>   - Mac highlighted as industry leader in local AI and agentic AI development.<br>   - Sustainability milestones (30% recycled content in products, 100% recycled cobalt/batteries).<br><br>---<br><br>### **3. Key Risks Mentioned**<br>- **Higher Memory Costs**: Expected to pressure gross margin in the June quarter, with potential long-term impact.<br>- **Supply Constraints**:<br>  - Persistent shortages for Mac mini, Mac Studio, and MacBook Neo (expected to last "several months").<br>  - Advanced node SoC supply issues impacting multiple product lines.<br>- **Operating Expense Growth**: R&D spending accelerating faster than overall company expenses (24% YoY increase, exceeding guidance due to one-time SG&A expense).<br><br>---<br><br>### **4. Forward Guidance or Outlook**<br>- **June Quarter Revenue**: Expected to grow **14%-17% YoY**.<br>- **Gross Margin**: Forecasted at **47.5%-48.5%** (down from 49.3% due to memory costs).<br>- **Operating Expenses**: Expected at **$18.8B-$19.1B** (slightly below Q1 levels).<br>- **Services Growth**: Expected to be similar to the reported quarter after normalizing FX.<br>- **FX Impact**: Provided a 2.5% tailwind to revenue growth in Q2; slightly favorable for Services.<br>- **Capital Allocation**:<br>  - No longer targeting net cash neutrality; evaluating cash and debt independently.<br>  - Continued commitment to returning excess capital (new $100B buyback, dividend increase).<br><br>---</p>
+  </div>
+</div>
+
+<h2>📊 Layer 2: AI-as-Judge Scores</h2>
+<div class="card" style="margin-bottom:20px">
+  <p>Both models were scored independently by Mistral on Completeness, Groundedness, and Structure.</p>
+  <div class="score-row"><span>Groq — Overall Score</span><strong>5/5</strong></div>
+  <div class="score-row"><span>Mistral — Overall Score</span><strong>5/5</strong></div>
+  <div class="finding">⚠️ Finding: Score Inflation — Both models received 5/5. Absolute scoring failed to differentiate quality. This is a known limitation of AI-as-a-judge evaluation.</div>
+</div>
+
+<h2>⚔️ Layer 3: Comparative Evaluation</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Mistral as Judge</h3>
+    <div class="verdict">
+      <h4>Verdict</h4>
+      <p>Winner: B<br>Reason: Summary B provides more granular financial details (e.g., product vs. services gross margin breakdown, regional growth metrics, customer satisfaction scores, and sustainability milestones) and clearer forward guidance (e.g., FX impact, capital allocation strategy). It also includes additional context like the new $100B buyback authorization and dividend increase, which are actionable for investors. Summary A omits these specifics, making it less comprehensive and informative.<br>Confidence: High</p>
+    </div>
+    <div class="finding">⚠️ Mistral picked itself (Model B) — Self-bias detected.</div>
+  </div>
+  <div class="card">
+    <h3>Groq as Judge</h3>
+    <div class="verdict">
+      <h4>Verdict</h4>
+      <p>Winner: A<br>Reason: Summary A captured more useful financial detail, particularly in its precise breakdown of services revenue ($31 billion, up 16%), dilute EPS ($2.10, up 22%), and the exact share repurchase amount ($11 billion for 42 million shares). Summary A also provided a more detailed breakdown of its top business highlights. Summary B, on the other hand, was more concise in its financial metrics and top highlights, which may be sufficient for a broad audience but lacks the granularity required for in-depth analysis.<br>Confidence: High</p>
+    </div>
+    <div class="finding">⚠️ Groq picked itself (Model A) — Self-bias detected.</div>
+  </div>
+</div>
+
+<div class="insight">
+  <h2>💡 PM Insights & Findings</h2>
+  <p><strong>Finding 1 — Score Inflation:</strong> Absolute 1-5 scoring gave both models perfect marks. When outputs are high quality, AI judges cannot differentiate. Recommendation: always pair absolute scoring with comparative evaluation.</p>
+  <p><strong>Finding 2 — Self-Bias:</strong> Every model favored its own output when acting as judge. This mirrors findings in the AI Engineering literature (Chip Huyen, 2025): GPT-4 shows 10% self-bias, Claude-v1 shows 25%. Recommendation: always use a neutral third-party judge or human evaluation for final decisions.</p>
+  <p><strong>PM Decision:</strong> Based on qualitative review, Mistral Small produced more structured and detailed output (captured $100B buyback, regional data, sustainability milestones). For a production earnings analyzer, Mistral Small would be the recommended model — pending cost and latency benchmarking.</p>
+</div>
+
+</body>
+</html>
